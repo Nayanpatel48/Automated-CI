@@ -1,4 +1,3 @@
-
 from seeded_repo import mod1 as mod
 def test_mod1():
     # deterministic simple assertions
